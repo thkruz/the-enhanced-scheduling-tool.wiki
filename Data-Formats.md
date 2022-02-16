@@ -1,3 +1,5 @@
+##Member Object
+### http://localhost:3001/user/:userid
 ```ts
 {
   Member: { 
@@ -11,6 +13,8 @@
 }
 ```
 
+##Member Object
+### http://localhost:3001/calendar/:day
 ```ts
 {
   Day: {
