@@ -1,8 +1,8 @@
-## Member Object
+## Roster Object
 http://localhost:3001/member
 ```ts
 {
-  MemberList: Member[];
+  Roster : Member[];
 }
 ```
 
