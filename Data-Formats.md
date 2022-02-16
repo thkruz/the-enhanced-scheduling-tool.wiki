@@ -1,5 +1,13 @@
-##Member Object
-### http://localhost:3001/user/:userid
+## Member Object
+http://localhost:3001/member
+```ts
+{
+  Roster: Member[];
+}
+```
+
+## Member Object
+http://localhost:3001/member/:memberid
 ```ts
 {
   Member: { 
@@ -13,32 +21,25 @@
 }
 ```
 
-##Member Object
-### http://localhost:3001/calendar/:day
+## Calendar Object
+http://localhost:3001/calendar
 ```ts
 {
-  Day: {
+  CalendarDay[]
+}
+```
+
+## CalendarDay Object
+http://localhost:3001/calendar/:day
+```ts
+{
+  CalendarDay: {
+    day-key: number;
+    year: number;
     month: number;
     day: number; 
     available: true | false; 
     shift: 'day' | 'swing' | 'mid'; 
   }
-}
-```
-
-```ts
-{
-  Roster: Member[];
-}
-```
-
-```ts
-{
-  Calendar: { 
-     date: Date;
-     day: Member[];
-     swing: Member[];
-     mid: Member[];
-  }[]
 }
 ```
