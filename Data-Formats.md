@@ -2,7 +2,7 @@
 http://localhost:3001/member
 ```ts
 {
-  Roster: Member[];
+  MemberList: Member[];
 }
 ```
 
@@ -16,7 +16,7 @@ http://localhost:3001/member/:memberid
     last: string;
     preference: 'day' | 'swing' | 'mid';
     nonavail: Date[] | null;
-    schedule: Day[];
+    schedule: CalendarDay[];
   }
 }
 ```
